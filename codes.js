@@ -15,13 +15,13 @@
  */
 window.REDEEM_CODES = [
   {
-    code: 'LUCKY2026',
+    code: '202612',
     draws: 2,
     startsAt: '2026-12-01T00:00:00+08:00',
     expiresAt: '2026-12-31T23:59:59+08:00'
   },
   {
-    code: 'LUCKY',
+    code: 'ALIZE',
     draws: 2,
     startsAt: '2026-12-01T00:00:00+08:00',
     expiresAt: '2026-12-31T23:59:59+08:00'
@@ -41,7 +41,7 @@ window.REDEEM_CODES = [
  */
 window.SPECIAL_REDEEM_CODES = [
   {
-    code: 'HAPPY',
+    code: 'HAPPYBIRTHDAYTOYOU',
     draws: 10,
     startsAt: '2026-12-01T00:00:00+08:00',
     expiresAt: '2026-12-31T23:59:59+08:00'
